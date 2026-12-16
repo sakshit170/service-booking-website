@@ -1,0 +1,137 @@
+boby {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    text-align: center;
+    padding: 100px 20x;
+}
+h1 {
+    color: #4b3392;
+    front-size: 36px;
+}
+p {
+    color: #110f0f;
+    front-size: 18px;
+}
+.services {
+    padding: 40px 20px;
+}
+
+.services h2 {
+    color: #333366;
+    font-size: 30px;
+}
+
+.service-box {
+    background: white;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.service-box h3 {
+    color: #333366;
+}
+
+button {
+    background-color: #333366;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.booking {
+    background-color: #ffffff;
+    padding: 40px 20px;
+    margin: 30px auto;
+    max-width: 500px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.booking h2 {
+    color: #333366;
+    margin-bottom: 25px;
+}
+
+.booking input,
+.booking select {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.booking button {
+    margin-top: 15px;
+}
+.navbar {
+    background-color: #333366;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    flex-wrap: wrap;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navbar a:hover {
+    color: yellow;
+}
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        padding: 0;
+        gap: 12px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .service-box {
+        width: 90%;
+        box-sizing: border-box;
+    }
+
+    .booking {
+        width: 90%;
+        box-sizing: border-box;
+    }
+
+}
+.service-box img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+footer {
+    background-color: #333366;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
