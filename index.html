@@ -3,82 +3,94 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <h1>Welcome to Our Service Booking Website</h1>
-    <p>Book your Service easily and quickly.</p>
-</body>
-<head>
+    <title>Service Booking Website</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<boby>
-    <section class="servics"></section>
-    <h2>Our Service</h2>
 
-    <div class="service-box">
-    <h3>Home Cleaning</h3>
-    <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=500" alt="Home Cleaning">
-    <p>Book professional home cleaning services.</p>
-    <button onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">
-    Book Now
-    </button>
-</div>
-<div class="service-box"> 
-    <h3>Electrician</h3>
-    <img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=500" alt="Electrician">
-    <p>Book expert electrician services</p>
-    <button onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">
-    Book Now
-</button>
-</div>
-</section>
-   <section class="booking">
-    
-    <button onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">
-    Book Now
-</button>
+<body>
 
-    <form>
-        <input type="text" placeholder="Enter Your Name" required>
+    <nav class="navbar">
+        <h2>ServiceBook</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#booking">Booking</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            <a href="#booking" class="login-btn">Login</a>
+        </ul>
+    </nav>
 
-        <input type="email" placeholder="Enter Your Email" required>
+    <section id="home">
+        <h1>Welcome to our Service Booking Website</h1>
+        <p>Book your service easily and quickly.</p>
+        <a href="#services" class="btn">Explore Services</a>
+    </section>
 
-        <input type="tel" placeholder="Enter Your Phone Number" required>
+    <section class="services" id="services">
+        <h2>Our Services</h2>
 
-        <select required>
-            <option value="">Select Your Service</option>
-            <option>Home Cleaning</option>
-            <option>Plumbing</option>
+        <div class="service-box">
+            <h3>Home Cleaning</h3>
+            <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=500" alt="Home Cleaning">
+            <p>Book professional home cleaning services.</p>
+            <button onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">Book Now</button>
+        </div>
+
+        <div class="service-box">
+            <h3>Plumbing</h3>
             <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?w=500" alt="Plumbing">
-            <option>Electrician</option>
-        </select>
+            <p>Book expert plumbing services.</p>
+            <button onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">Book Now</button>
+        </div>
 
-        <input type="date" required>
+        <div class="service-box">
+            <h3>Electrician</h3>
+            <img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=500" alt="Electrician">
+            <p>Book expert electrician services.</p>
+            <button onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">Book Now</button>
+        </div>
+    </section>
 
-        <button type="submit">Submit Booking</button>
-    </form>
-</section> 
-<nav class="navbar">
-    <h2>ServiceBook</h2>
+    <section class="booking" id="booking">
+        <h2>Book Your Service</h2>
 
-    <ul>
-        <section id="home">
-        <li><a href="#home">Home</a></li>
-        </section>
+        <form id="bookingForm">
+            <input type="text" placeholder="Enter Your Name" required>
+            <input type="email" placeholder="Enter Your Email" required>
+            <input type="tel" placeholder="Enter Your Phone Number" required>
 
-        <li><a href="#services">Services</a></li>
-        <section class="services" id="services"></section>
-        
-        <li><a href="#booking">Booking</a></li>
-        <section class="booking" id="booking"></section>
-    </ul>
-</nav>
-<script src="script.js"></script>
-<footer>
-    <h3>ServiceBook</h3>
-    <p>Your trusted partner for home services.</p>
-    <p>© 2026 ServiceBook. All Rights Reserved.</p>
-</footer>
-</boby>
+            <select required>
+                <option value="">Select Your Service</option>
+                <option>Home Cleaning</option>
+                <option>Plumbing</option>
+                <option>Electrician</option>
+            </select>
+
+            <input type="date" required>
+
+            <button type="submit">Submit Booking</button>
+            <a href="#booking" class="signup-btn">Sign Up</a>
+        </form>
+    </section>
+<section class="about" id="about">
+    <h2>About Us</h2>
+    <p>
+        ServiceBook makes booking home services easy and convenient.
+        We provide trusted cleaning, plumbing and electrician services.
+    </p>
+</section>
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@servicebook.com</p>
+    <p>Demo Contact Number: 123456789</p>
+</section>
+    <footer>
+        <h3>ServiceBook</h3>
+        <p>Your trusted partner for home services.</p>
+        <p>© 2026 ServiceBook. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
 </html>
