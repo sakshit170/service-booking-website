@@ -1,0 +1,7 @@
+A              B             C             D             E                F               G
+1 test_id   test_case    expected      observed       pass_fail       evidence
+T01         Normalinput Valid,input should be accepted,,,
+T02         Missing or empty input,Missing input should be rejected,Please fill out this field,PASS,Browser validation message screenshot
+T03         Constraint violation,Invalid service IDs should be rejected,Invalid service selected,PASS,Browser error message observed
+
+

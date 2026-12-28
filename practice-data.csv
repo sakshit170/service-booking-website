@@ -1,0 +1,26 @@
+       A                     BCDEF
+ 1 service_id Iname    duration_mirprice       available_slot
+ 2 SERVICE-00SampleA   84             306        11:00
+ 3 SERVICE-00SampleB   16             374        11:00
+ 4 SERVICE-00SampleC   19             375         9:00
+ 5 SERVICE-00SampleB   73             117        15:30
+ 6 SERVICE-00SampleC   29             290        11:00
+ 7 SERVICE-00SampleC   51             125        11:00
+ 8 SERVICE-00SampleC   78             321        11:00
+ 9 SERVICE-00SampleC   61             246        11:00 
+10 SERVICE-00SampleA   81             101        11:00
+11 SERVICE-00SampleB   54             185        15:30
+12 SERVICE-00SampleC   22             166        15:30
+13 SERVICE-00SampleC   24             400        11:00
+14 SERVICE-00SampleC   85             433         9:00
+15 SERVICE-00SampleB   73             132        11:00
+16 SERVICE-00SampleC   65             233         9:00
+17 SERVICE-00 SampleC  41             122        15:30
+18 SERVICE-00 SampleC  74             138        11:00
+19 SERVICE-00 SampleA  18             401        15:30
+20 SERVICE-00 SampleB  66             81         15:30
+21 SERVICE-00:SampleA  58             174        15:30
+22 SERVICE-00:SampleC  70             342        15:30
+23 SERVICE-00:SampleA  33             380        11:00
+24 SERVICE-00:SampleB  25             281         9:00
+25 SERVICE-00:SampleA  45             207        15:30

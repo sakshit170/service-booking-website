@@ -1,0 +1,8 @@
+     A               B                C                 D                E                   F
+1 field           lexample       meaning_or_unit
+2 service_id      SERVICE-00Synthetic identifier; preserve as text
+3 name            Sample A   Name; fictional practice value
+4 duration_min    84 Duration min; fictional practice value
+5 price           306 Price; fictional practice value
+6available_slo    11:00 Available slot; fictional practice value
+7
