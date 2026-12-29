@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ServiceBook - Mock API</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #eef6ff;
+      padding: 25px;
+    }
+
+    h1 {
+      color: #1769aa;
+    }
+
+    .service {
+      background: white;
+      padding: 15px;
+      margin: 12px 0;
+      border-radius: 10px;
+    }
+
+    input, button {
+      padding: 10px;
+      margin: 8px 0;
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    button {
+      background: #1769aa;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    #message {
+      font-weight: bold;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>ServiceBook - Mock API Integration</h1>
+
+  <h2>Available Services</h2>
+  <div id="service-list">Loading services...</div>
+
+  <h2>Book a Service</h2>
+
+  <form id="mockBookingForm">
+    <input type="text" id="mockName"
+      placeholder="Enter your name" required>
+
+    <input type="text" id="mockServiceId"
+      placeholder="Select a service" required>
+
+    <button type="submit">Book Now</button>
+  </form>
+
+  <p id="message"></p>
+
+  <script type="module" src="app.js"></script>
+
+</body>
+</html>
