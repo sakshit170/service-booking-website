@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Mobile responsiveness,Website should fit mobile screen,Website displayed properly on iPhone 16,PASS,mobile-test.png
+T02,Keyboard navigation,Tab and Enter should work,Tab focused links and Enter moved to booking form,PASS,keyboard-test.png
+T03,Failed request,Website should show a proper error message,Offline mode showed connection error and failed page requests,NEEDS IMPROVEMENT,failed-request-test.png
