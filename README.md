@@ -1,43 +1,59 @@
-# Task 03 – Mock API Integration
+Task 04 – Test and Deploy
 
-## Project Overview
-This project demonstrates mock API integration for the ServiceBook website. It loads service records and allows users to submit a service booking.
+Project
 
-## Tools Used
-- HTML
-- CSS
-- JavaScript
+ServiceBook – Web Development Internship
+
+Objective
+
+To test the ServiceBook website for mobile responsiveness, keyboard accessibility, and failed requests before preview.
+
+Tools Used
+
 - Visual Studio Code
-- Google Chrome
-- Live Server
+- HTML, CSS and JavaScript
+- Google Chrome Developer Tools
+- GitHub
 
-## Files Included
-- practice-data.csv – Contains 24 synthetic service records.
-- data-dictionary.csv – Describes the data fields.
-- validation-template.csv – Contains three validation test cases and their results.
-- mock-api.js – Provides mock service and booking functions.
-- app.js – Handles service loading and booking submission.
-- mock-api.html – Displays the application.
+Inputs
 
-## Steps Performed
-1. Created synthetic service data.
-2. Created mock service and booking functions.
-3. Added a loading message while services are being loaded.
-4. Displayed available services on the webpage.
-5. Added service selection and booking functionality.
-6. Added input validation.
-7. Tested normal input, missing input, and invalid service ID.
+- Previous task output (Task 03)
+- practice-data.csv
+- Synthetic practice data
 
-## Assumptions
-- All service records are fictional practice data.
-- The mock API simulates a one-second response delay.
-- A valid service ID must exist in the service list.
-- No real customer information is used.
+Original-to-Output Workflow
 
-## Limitations
-- This project uses JavaScript mock functions, not a real backend API.
-- Booking data is not permanently stored.
-- No real payment or booking confirmation service is connected.
+1. Used the previous Task 03 project as the baseline.
+2. Opened the website using Live Server.
+3. Tested the website in iPhone 16 mobile view.
+4. Checked keyboard navigation using Tab and Enter.
+5. Simulated an offline condition using Chrome Network tools.
+6. Captured screenshots and recorded the results in validation-report.csv.
 
-## Validation
-Three test cases (T01, T02, and T03) were performed. Results are recorded in validation-template.csv.
+Validation Results
+
+- T01 – Mobile responsiveness: PASS
+- T02 – Keyboard navigation: PASS
+- T03 – Failed request: NEEDS IMPROVEMENT
+
+Evidence
+
+- mobile-test.png
+- keyboard-test.png
+- failed-request-test.png
+- validation-report.csv
+
+Assumptions
+
+All practice data is fictional and used only for learning purposes.
+
+Limitations
+
+- Testing was performed in a local browser environment.
+- Offline mode showed a connection error.
+- A custom application-level failed-request message still needs verification.
+- No real customer data or production systems were used.
+
+Result
+
+Mobile and keyboard checks passed. Offline testing was performed and documented. Further improvement is needed for failed-request handling.
